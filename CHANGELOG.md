@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/googleapis/mcp-toolbox/compare/v1.3.0...v1.4.0) (2026-05-28)
+
+
+### Features
+
+* Add Python wheel packaging for UVX support ([#3266](https://github.com/googleapis/mcp-toolbox/issues/3266)) ([d290745](https://github.com/googleapis/mcp-toolbox/commit/d290745b61c3bcc6ecb54fee316127e1fee1860a))
+
 ## [1.3.0](https://github.com/googleapis/mcp-toolbox/compare/v1.2.0...v1.3.0) (2026-05-21)
 
 
